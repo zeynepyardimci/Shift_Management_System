@@ -1,0 +1,43 @@
+{
+  "name": "vardiyasistemi",
+  "version": "1.0.0",
+  "description": "This README would normally document whatever steps are necessary to get the application up and running.",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^21.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.0",
+    "@vitejs/plugin-react": "^4.2.1",
+    "cypress": "^12.11.0",
+    "esbuild": "^0.19.12",
+    "start-server-and-test": "^2.1.2",
+    "vite": "^5.0.12"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.83.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "cypress:run:models": "cypress run --spec \"cypress/e2e/models/*.cy.js\"",
+    "cypress:run:frontend": "start-server-and-test \"cd shiftflow-ui-main && npm run dev\" http://localhost:5173 \"cypress run --spec cypress/e2e/frontend/*.cy.js\"",
+    "cypress:run:features": "cypress run --spec \"cypress/e2e/features/**/*.feature\"",
+    "cypress:verify": "cypress verify",
+    "cypress:test:all": "powershell -ExecutionPolicy Bypass -File ./run_all_tests_with_videos.ps1",
+    "test:all": "powershell -ExecutionPolicy Bypass -File ./run_all_tests_with_videos.ps1",
+    "dev": "vite",
+    "build": "cd shiftflow-ui-main && npm run build:dev",
+    "build:frontend": "cd shiftflow-ui-main && npm install && npm run build:dev",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
